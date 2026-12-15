@@ -137,7 +137,7 @@ These are planned items, not claims about existing functionality. See the [Arabi
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
-Copyright (c) 2026 PUT YOUR NAME HERE.
+Copyright (c) 2026 Ahmed Abo Basha.
 
 ## Credits
 
