@@ -1,0 +1,23 @@
+# Build outputs
+/build/
+/out/
+/.vs/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+
+# Local IDE and CMake configuration
+*.user
+*.user.*
+CMakeUserPresets.json
+
+# Generated logs and deployment packages
+aqtinstall.log
+/FlowerShopSystem.exe
+/customer-deployment/
+
+# Local application data and SQLite databases
+data/
+*.db
+*.db-wal
+*.db-shm
