@@ -1,24 +1,29 @@
 # Contributing
 
-Thanks for helping improve Flower Shop Management System. For larger changes, open an issue first to agree on the scope. Keep pull requests focused and preserve existing sales, inventory, and database behavior unless the change explicitly targets it.
+Thanks for your interest in improving the Flower Shop Management System!
 
-## Development
+## Getting started
 
-- Use C++17, Qt 6 Widgets, and the existing CMake project structure.
-- Follow the neighboring code's naming, formatting, and error-handling patterns.
-- Update the relevant English and Arabic documentation for user-visible changes.
-- Do not include real customer databases, credentials, personal machine paths, or generated build/deployment files.
+1. Fork the repository and create a branch from `main`.
+2. Build the project following the **Build & Run** section in [README.md](README.md)
+   (Windows, Visual Studio 2022, Qt 6.8.x, CMake 3.21+).
+3. Make your change, keeping the existing code style (C++17, Qt 6).
+4. Run the automated tests before opening a pull request:
 
-## Build and test
+   ```powershell
+   $env:QT_QPA_PLATFORM = 'offscreen'
+   ctest --test-dir build -C Release --output-on-failure
+   ```
 
-On Windows with Visual Studio 2022 and Qt 6.8.x (`msvc2022_64`), configure and build from PowerShell at the repository root:
+5. Open a pull request describing what changed and why.
 
-```powershell
-$env:QT6_DIR = 'C:\Qt\6.8.3\msvc2022_64'
-cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_PREFIX_PATH="$env:QT6_DIR"
-cmake --build build --config Release --parallel
-$env:QT_QPA_PLATFORM = 'offscreen'
-ctest --test-dir build -C Release --output-on-failure
-```
+## Guidelines
 
-Include the commands and results used to verify a pull request. Never commit generated `build/` or `customer-deployment/` output.
+- Keep pull requests focused on a single change.
+- Add or update tests when you change behavior.
+- Never commit real customer data, databases (`*.db`), build output, or secrets.
+- UI changes: please attach a screenshot (use fake demo data only).
+
+## Reporting bugs and ideas
+
+Use the issue templates: **Bug report** or **Feature request**.

@@ -1,19 +1,18 @@
-## Summary
+## What does this PR do?
 
-Describe the change and its motivation.
+<!-- A short description of the change and why it is needed. -->
 
-## Related issue
+## How was it tested?
 
-Closes #
+- [ ] Built successfully (Release)
+- [ ] `ctest` passes
+- [ ] Checked the UI manually (if UI changed)
 
-## Verification
+## Screenshots (if UI changed)
 
-- [ ] I built the affected target(s).
-- [ ] I ran relevant tests and documented any that could not be run.
-- [ ] I updated documentation where needed.
+<!-- Use fake demo data only. -->
 
 ## Checklist
 
-- [ ] The change is limited to the intended scope.
-- [ ] No real customer data, credentials, or personal local paths are included.
-- [ ] UI changes include screenshots when useful.
+- [ ] No real customer data, `.db` files, or secrets are included
+- [ ] Documentation updated if needed

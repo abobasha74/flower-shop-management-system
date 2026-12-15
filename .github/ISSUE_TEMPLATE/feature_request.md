@@ -1,23 +1,19 @@
 ---
 name: Feature request
-about: Suggest an improvement for Flower Shop Management System
+about: Suggest an idea or improvement
 title: "[Feature] "
 labels: enhancement
-assignees: ""
+assignees: ''
 ---
 
-## Problem or need
+## Problem
 
-What would you like to be able to do?
+What problem would this feature solve?
 
 ## Proposed solution
 
-Describe the behavior or workflow you would find useful.
+How do you imagine it working?
 
 ## Alternatives considered
 
-Describe any alternatives or workarounds you have considered.
-
-## Additional context
-
-Add examples or screenshots if helpful. Do not include real customer data or other sensitive information.
+Anything else you thought about.

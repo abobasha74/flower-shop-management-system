@@ -1,14 +1,14 @@
 ---
 name: Bug report
-about: Report a reproducible problem in Flower Shop Management System
+about: Report something that is not working
 title: "[Bug] "
 labels: bug
-assignees: ""
+assignees: ''
 ---
 
-## Summary
+## Description
 
-Describe what happened.
+A clear description of the problem.
 
 ## Steps to reproduce
 
@@ -18,18 +18,18 @@ Describe what happened.
 
 ## Expected behavior
 
-What did you expect to happen?
+What you expected to happen.
 
 ## Actual behavior
 
-What happened instead?
+What happened instead.
 
 ## Environment
 
-- App version:
 - Windows version:
-- Qt version, if known:
+- Qt version:
+- App version / commit:
 
-## Supporting details
+## Screenshots / logs
 
-Add relevant screenshots or error messages. Do not attach real customer data, database files, passwords, or other sensitive information.
+If relevant (please hide any real customer data).
