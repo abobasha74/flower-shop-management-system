@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>fonts/Cairo.ttf</file>
+        <file>fonts/Tajawal-Regular.ttf</file>
+        <file>fonts/Tajawal-Medium.ttf</file>
+        <file>fonts/Tajawal-Bold.ttf</file>
+        <file>fonts/Tajawal-ExtraBold.ttf</file>
+        <file>styles/theme.qss</file>
+        <file>icons/check_white.png</file>
+        <file>icons/chevron_down.png</file>
+        <file>icons/chevron_up.png</file>
+        <file alias="images/logo.png">../assets/logo.png</file>
+        <file alias="images/default_bouquet.png">../assets/default_bouquet.png</file>
+    </qresource>
+</RCC>
